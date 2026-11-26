@@ -1,0 +1,203 @@
+/* Configuracion general de toda la pagina */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f7f3; /* Fondo crema muy suave para no cansar la vista */
+    color: #333333;
+}
+
+/* Estilo del encabezado (Header) que se repite en las 4 paginas */
+header {
+    background-color: #1b3b6f; /* Azul marino: transmite confianza y seguridad */
+    color: #ffffff;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 5px solid #ff8c42; /* Linea naranja de contraste */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+    color: #ffd166;
+}
+
+/* Menu de navegacion hecho con listas */
+nav {
+    background-color: #ff8c42; /* Naranja: energia, diversion y calidez */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none; /* Quitamos los puntos de la lista */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block; /* Ponemos los elementos de la lista en horizontal */
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1b3b6f; /* Texto oscuro sobre fondo claro para buen contraste */
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* Efecto al pasar el mouse sobre el menu */
+nav ul li a:hover {
+    background-color: #1b3b6f;
+    color: #ffffff;
+}
+
+/* Contenedor principal para centrar y alinear el contenido */
+.contenedor {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1b3b6f;
+    border-bottom: 2px solid #ff8c42;
+    padding-bottom: 8px;
+}
+
+/* Estilos para la imagen principal y de quienes somos */
+.imagen-destacada {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Estilos de la tabla de productos (SIN BORDES como pide la rubrica) */
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    margin-top: 20px;
+}
+
+.tabla-productos th {
+    background-color: #1b3b6f;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+    border: none;
+}
+
+.tabla-productos td {
+    padding: 15px;
+    border: none;
+    vertical-align: middle;
+}
+
+/* Efecto hover en las filas de la tabla al pasar el mouse */
+.tabla-productos tr:hover {
+    background-color: #fff0e5; /* Cambia a un tono naranja muy bajito */
+    transition: background-color 0.2s;
+}
+
+/* Tamano uniforme para las imagenes de los productos */
+.img-producto {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #d9534f;
+    font-size: 18px;
+}
+
+/* Estilos para el formulario de contacto */
+.formulario-contacto {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.grupo-campo {
+    margin-bottom: 15px; /* Proximidad: agrupa etiqueta con su caja */
+}
+
+.grupo-campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1b3b6f;
+}
+
+.grupo-campo input[type="text"],
+.grupo-campo input[type="tel"],
+.grupo-campo input[type="email"],
+.grupo-campo input[type="number"],
+.grupo-campo select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Botones de envio y borrado con colores distintos y buen contraste */
+.btn-enviar {
+    background-color: #2a9d8f; /* Verde azulado: accion positiva */
+    color: #ffffff; /* Letras claras sobre fondo oscuro */
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn-enviar:hover {
+    background-color: #21867a;
+}
+
+.btn-borrar {
+    background-color: #e9c46a; /* Amarillo ocre: advertencia suave */
+    color: #1b3b6f; /* Letras oscuras sobre fondo claro */
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-borrar:hover {
+    background-color: #d4b059;
+}
+
+/* Pie de pagina (Footer) que se repite en las 4 paginas */
+footer {
+    background-color: #1b3b6f;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}

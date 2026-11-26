@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Patitas Felices - Productos</title>
+    <!-- Enlace a nuestra hoja de estilos externa -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Patitas Felices</h1>
+        <p>Todo lo que tu mejor amigo necesita en un solo lugar</p>
+    </header>
+
+    <!-- Menu de navegacion -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Quiénes somos</a></li>
+            <li><a href="productos.html">Productos y servicios</a></li>
+            <li><a href="contacto.html">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+    <!-- Catalogo de 6 productos en tabla sin bordes -->
+    <main class="contenedor">
+        <h2>Nuestros Productos</h2>
+        <p>Pasa el cursor sobre las imágenes para ver otra vista del accesorio.</p>
+
+        <!-- Tabla sin bordes con efecto hover en las filas definido en el CSS -->
+        <table class="tabla-productos">
+            <tr>
+                <th>Imagen</th>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+
+            <!-- Producto 1 -->
+            <tr>
+                <td>
+                    <!-- Imagen con sustitucion al pasar el mouse (onmouseover / onmouseout) -->
+                    <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400'" 
+                         alt="Cama acolchada para mascota" class="img-producto">
+                </td>
+                <td><strong>Cama Acolchada Suave</strong></td>
+                <td>Cama redonda con relleno de algodón hipoalergénico, ideal para perros medianos y gatos. Lavable en casa.</td>
+                <td class="precio">$450.00 MXN</td>
+            </tr>
+
+            <!-- Producto 2 -->
+            <tr>
+                <td>
+                    <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400'" 
+                         alt="Collar y correa ajustable" class="img-producto">
+                </td>
+                <td><strong>Set Collar y Correa</strong></td>
+                <td>Fabricado en nylon reforzado con broche de seguridad metálico y cinta reflejante para paseos nocturnos.</td>
+                <td class="precio">$220.00 MXN</td>
+            </tr>
+
+            <!-- Producto 3 -->
+            <tr>
+                <td>
+                    <img src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1575425186775-b8de9a427e67?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=400'" 
+                         alt="Juguete mordedera" class="img-producto">
+                </td>
+                <td><strong>Juguete Mordedera de Cuerda</strong></td>
+                <td>Cuerda trenzada de algodón natural que ayuda a limpiar los dientes y reducir el estrés de tu perro.</td>
+                <td class="precio">$130.00 MXN</td>
+            </tr>
+
+            <!-- Producto 4 -->
+            <tr>
+                <td>
+                    <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=400'" 
+                         alt="Rascador para gato" class="img-producto">
+                </td>
+                <td><strong>Torre Rascador para Gatos</strong></td>
+                <td>Poste forrado en cuerda de sisal natural con plataforma superior y pelota colgante para afilar garras.</td>
+                <td class="precio">$680.00 MXN</td>
+            </tr>
+
+            <!-- Producto 5 -->
+            <tr>
+                <td>
+                    <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400'" 
+                         alt="Platos dobles de acero" class="img-producto">
+                </td>
+                <td><strong>Comedero Doble Antiderrapante</strong></td>
+                <td>Base de silicón con dos tazones desmontables de acero inoxidable para agua y croquetas.</td>
+                <td class="precio">$190.00 MXN</td>
+            </tr>
+
+            <!-- Producto 6 -->
+            <tr>
+                <td>
+                    <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400" 
+                         onmouseover="this.src='https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=400'" 
+                         onmouseout="this.src='https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400'" 
+                         alt="Casa y rueda para pequenas mascotas" class="img-producto">
+                </td>
+                <td><strong>Set Hábitat Pequeñas Mascotas</strong></td>
+                <td>Incluye casita de madera ecológica y rueda silenciosa ideal para hámsters, cobayas o erizos.</td>
+                <td class="precio">$310.00 MXN</td>
+            </tr>
+        </table>
+    </main>
+
+    <!-- Pie de pagina -->
+    <footer>
+        <p>Desarrollado por: Denisse, Aremy, Mariana y Yordi - Proyecto Final Diseño Gráfico</p>
+    </footer>
+
+</body>
+</html>
