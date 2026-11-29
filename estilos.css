@@ -3,52 +3,52 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f9f7f3; /* Fondo crema muy suave para no cansar la vista */
-    color: #333333;
+    background-color: #edf6f9; /* Fondo claro fresco sin ruido visual */
+    color: #2b2d42;
 }
 
 /* Estilo del encabezado (Header) que se repite en las 4 paginas */
 header {
-    background-color: #1b3b6f; /* Azul marino: transmite confianza y seguridad */
+    background-color: #006d77; /* Verde turquesa profundo: frescura, salud y confianza */
     color: #ffffff;
     padding: 25px 15px;
     text-align: center;
-    border-bottom: 5px solid #ff8c42; /* Linea naranja de contraste */
+    border-bottom: 5px solid #e29578; /* Acento coral */
 }
 
 header h1 {
     margin: 0;
-    font-size: 32px;
+    font-size: 34px;
     letter-spacing: 1px;
 }
 
 header p {
     margin: 5px 0 0 0;
     font-size: 16px;
-    color: #ffd166;
+    color: #ffddd2;
 }
 
 /* Menu de navegacion hecho con listas */
 nav {
-    background-color: #ff8c42; /* Naranja: energia, diversion y calidez */
+    background-color: #83c5be; /* Turquesa medio llamativo y amigable */
     padding: 10px 0;
 }
 
 nav ul {
-    list-style-type: none; /* Quitamos los puntos de la lista */
+    list-style-type: none;
     margin: 0;
     padding: 0;
     text-align: center;
 }
 
 nav ul li {
-    display: inline-block; /* Ponemos los elementos de la lista en horizontal */
+    display: inline-block;
     margin: 0 15px;
 }
 
 nav ul li a {
     text-decoration: none;
-    color: #1b3b6f; /* Texto oscuro sobre fondo claro para buen contraste */
+    color: #003840; /* Texto oscuro sobre fondo claro para alto contraste */
     font-weight: bold;
     font-size: 16px;
     padding: 8px 15px;
@@ -57,7 +57,7 @@ nav ul li a {
 
 /* Efecto al pasar el mouse sobre el menu */
 nav ul li a:hover {
-    background-color: #1b3b6f;
+    background-color: #006d77;
     color: #ffffff;
 }
 
@@ -69,12 +69,12 @@ nav ul li a:hover {
     background-color: #ffffff;
     padding: 25px;
     border-radius: 8px;
-    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 h2 {
-    color: #1b3b6f;
-    border-bottom: 2px solid #ff8c42;
+    color: #006d77;
+    border-bottom: 2px solid #e29578;
     padding-bottom: 8px;
 }
 
@@ -88,7 +88,7 @@ h2 {
     border-radius: 8px;
 }
 
-/* Estilos de la tabla de productos (SIN BORDES como pide la rubrica) */
+/* Estilos de la tabla de productos (SIN BORDES) */
 .tabla-productos {
     width: 100%;
     border-collapse: collapse;
@@ -97,7 +97,7 @@ h2 {
 }
 
 .tabla-productos th {
-    background-color: #1b3b6f;
+    background-color: #006d77;
     color: #ffffff;
     padding: 12px;
     text-align: left;
@@ -112,11 +112,11 @@ h2 {
 
 /* Efecto hover en las filas de la tabla al pasar el mouse */
 .tabla-productos tr:hover {
-    background-color: #fff0e5; /* Cambia a un tono naranja muy bajito */
+    background-color: #ffddd2; /* Tono coral pastel suave al senalar */
     transition: background-color 0.2s;
 }
 
-/* Tamano uniforme para las imagenes de los productos */
+/* Tamaño uniforme para las imagenes de los productos */
 .img-producto {
     width: 150px;
     height: 150px;
@@ -126,7 +126,7 @@ h2 {
 
 .precio {
     font-weight: bold;
-    color: #d9534f;
+    color: #c85a32;
     font-size: 18px;
 }
 
@@ -138,14 +138,14 @@ h2 {
 }
 
 .grupo-campo {
-    margin-bottom: 15px; /* Proximidad: agrupa etiqueta con su caja */
+    margin-bottom: 15px;
 }
 
 .grupo-campo label {
     display: block;
     font-weight: bold;
     margin-bottom: 5px;
-    color: #1b3b6f;
+    color: #006d77;
 }
 
 .grupo-campo input[type="text"],
@@ -155,15 +155,15 @@ h2 {
 .grupo-campo select {
     width: 100%;
     padding: 10px;
-    border: 1px solid #cccccc;
+    border: 1px solid #b8d8d8;
     border-radius: 4px;
     box-sizing: border-box;
 }
 
 /* Botones de envio y borrado con colores distintos y buen contraste */
 .btn-enviar {
-    background-color: #2a9d8f; /* Verde azulado: accion positiva */
-    color: #ffffff; /* Letras claras sobre fondo oscuro */
+    background-color: #006d77; /* Turquesa oscuro con letras blancas */
+    color: #ffffff;
     border: none;
     padding: 12px 25px;
     font-size: 16px;
@@ -174,12 +174,12 @@ h2 {
 }
 
 .btn-enviar:hover {
-    background-color: #21867a;
+    background-color: #004e55;
 }
 
 .btn-borrar {
-    background-color: #e9c46a; /* Amarillo ocre: advertencia suave */
-    color: #1b3b6f; /* Letras oscuras sobre fondo claro */
+    background-color: #e29578; /* Coral claro con letras oscuras */
+    color: #1d1e2c;
     border: none;
     padding: 12px 25px;
     font-size: 16px;
@@ -189,12 +189,12 @@ h2 {
 }
 
 .btn-borrar:hover {
-    background-color: #d4b059;
+    background-color: #d17f60;
 }
 
 /* Pie de pagina (Footer) que se repite en las 4 paginas */
 footer {
-    background-color: #1b3b6f;
+    background-color: #006d77;
     color: #ffffff;
     text-align: center;
     padding: 15px;
